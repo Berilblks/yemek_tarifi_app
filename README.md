@@ -1,16 +1,29 @@
-# yemek_tarifi_app
+# Recipe Detail UI with Flutter
 
-A new Flutter project.
+**This project is a mobile application component developed using Dart and Flutter to create an interface that displays visuals and details of recipes.**
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+## About the Project
 
-A few resources to get you started if this is your first Flutter project:
+This project focuses on the detailed presentation of a single food recipe. The main goal was to practice advanced UI layout techniques in Flutter, utilizing widgets like `Expanded`, `Spacer`, `Row`, and `Column` to create a structured and appealing display.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **UI/UX Excellence:** The design uses a dominant **Orange** theme, reminiscent of cooking and culinary apps, providing a warm and inviting look.
+* **Responsive Layout:** The application dynamically calculates widget sizes (text size, button height, padding) using `MediaQuery` to ensure the layout remains visually consistent and functional across various mobile devices and screen sizes.
+* **Reusable Widget:** A custom `Yazi` widget is implemented to standardize text styling and size across the page.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+## Technologies
+
+| **Main Language** | **Dart** | The foundational language for the entire application logic. |
+| **Framework** | **Flutter SDK** | Used to build the native, declarative UI components. |
+
+
+## Key Features
+
+The application provides a feature-rich interface for viewing a recipe:
+
+* **Header Image:** Prominent display of the food item's image (`images/yemekresim.jpeg`) covering the full width.
+* **Interactive Buttons:** Horizontally expanded "BEĞEN" (Like) and "YORUM YAP" (Comment) buttons with distinct colors and full-width layout, utilizing `TextButton` with custom styling.
+* **Recipe Metadata:** Clear presentation of the recipe title ("Köfte"), a brief description, and the publication date.
+* **Detailed Instructions:** A dedicated section for the full recipe instructions, ensuring readability via the custom `Yazi` widget.
+* **Scrolling Support:** Uses `SingleChildScrollView` to guarantee the entire content is viewable on smaller screens.
