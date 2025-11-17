@@ -14,8 +14,8 @@ This project focuses on the detailed presentation of a single food recipe. The m
 
 ## Technologies
 
-| **Main Language** | **Dart** | The foundational language for the entire application logic. |
-| **Framework** | **Flutter SDK** | Used to build the native, declarative UI components. |
+    **Main Language** : **Dart**  The foundational language for the entire application logic. 
+    **Framework** : **Flutter SDK**  Used to build the native, declarative UI components. 
 
 
 ## Key Features
